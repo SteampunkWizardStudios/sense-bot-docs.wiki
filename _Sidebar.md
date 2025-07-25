@@ -1,5 +1,5 @@
 # Commands
-## `/role`
-## `/wiki`
-## `/role`
-## `/tsar`
+* `/role`
+* `/wiki`
+* `/role`
+* `/tsar`
