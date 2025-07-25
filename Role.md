@@ -35,7 +35,7 @@ The name of the role, when created uses the name "(displayName)'s role"
 > [!IMPORTANT]
 > You must be boosting a server that grants access to enhanced role styles to use the gradient or holographic options.
 
-The color inputs (`color`, `start` or `end`) accept multiple formats
+The color inputs (`color`, `start` or `end`) accept multiple formats:
 - A hexadecimal color (#ff0000)
 - A hexadecimal color without the # sign (ff0000)
 - A hexadecimal integer (0xff0000)
@@ -111,5 +111,11 @@ The color inputs (`color`, `start` or `end`) accept multiple formats
 </details>
 
 ## Icon
+> [!IMPORTANT]
+> Icons must be a PNG, JPG or WEBP image less than 2MB
+
+Can be uploaded or set to a previously uploaded icon.
+
+
 
 # Deleting
