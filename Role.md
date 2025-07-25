@@ -28,5 +28,88 @@
 5. Wait for [approval](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Edit-Approval-Process), if your DMs are open, you will receive a notification when it is approved or denied.
 
 # Edit Options
+## Name
+The name of the role, when created uses the name "(displayName)'s role"
+
+## Color
+> [!IMPORTANT]
+> You must be boosting a server that grants access to enhanced role styles to use the gradient or holographic options.
+
+The color inputs (`color`, `start` or `end`) accept multiple formats
+- A hexadecimal color (#ff0000)
+- A hexadecimal color without the # sign (ff0000)
+- A hexadecimal integer (0xff0000)
+- "Random"
+- A preset Discord color name ("White", "Aqua", "Blurple", "NotQuiteBlack", etc.)
+
+> [!NOTE]
+> A pure black color is the default color for Discord roles and will remove the color rather than making it black.
+
+<details>
+<summary>Full List of Preset Colors</summary>
+
+- Default
+
+- White
+
+- Aqua
+
+- Green
+
+- Blue
+
+- Yellow
+
+- Purple
+
+- LuminousVividPink
+
+- Fuchsia
+
+- Gold
+
+- Orange
+
+- Red
+
+- Grey
+
+- Navy
+
+- DarkAqua
+
+- DarkGreen
+
+- DarkBlue
+
+- DarkPurple
+
+- DarkVividPink
+
+- DarkGold
+
+- DarkOrange
+
+- DarkRed
+
+- DarkGrey
+
+- DarkerGrey
+
+- LightGrey
+
+- DarkNavy
+
+- Blurple
+
+- Greyple
+
+- DarkButNotBlack
+
+- NotQuiteBlack 
+
+</details>
+
+## Icon
 
 # Deleting
