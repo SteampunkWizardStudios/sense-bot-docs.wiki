@@ -116,7 +116,7 @@ The color inputs (`color`, `start` or `end`) accept multiple formats:
 
 Can be uploaded or set to a previously uploaded icon.
 
-Uploaded icons are stored in the `/uploads/icons` directory with a subdirectory for each user id. Inside the user directories are the uploaded icons, whose names populate the autocomplete for `/role icon-previous`.
+Uploaded icons are stored in the `/uploads/icons` directory with a subdirectory for each user id. Inside the user directories are the uploaded icons, whose names populate the autocomplete for `/role icon-previous`. Icons are never deleted.
 
 # Deleting
 `/role delete`
