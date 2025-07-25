@@ -7,4 +7,4 @@
 
 # Editing
 1. Run `/role edit` to bring up your role edit menu if you do not have it up already.
-<img width="888" height="654" alt="image" src="https://github.com/user-attachments/assets/d7d57f9c-92ed-428f-9508-5779f3eb4025" />
+<img width="666" height="490.5" alt="image" src="https://github.com/user-attachments/assets/d7d57f9c-92ed-428f-9508-5779f3eb4025" />
