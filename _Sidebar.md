@@ -7,4 +7,3 @@
 - [Approval Process](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Edit-Approval-Process)
 ## [`/assign`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Assign)
 ## [`/wiki`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Wiki)
-## [`/tsar`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Tsar)
