@@ -26,3 +26,7 @@
 <img width="662.25" height="484.5" alt="image" src="https://github.com/user-attachments/assets/cc7aaa66-29bc-44bb-91a1-c3702a0a647f" />
 
 5. Wait for [approval](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Edit-Approval-Process), if your DMs are open, you will receive a notification when it is approved or denied.
+
+# Edit Options
+
+# Deleting
