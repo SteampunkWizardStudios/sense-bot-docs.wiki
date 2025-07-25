@@ -15,5 +15,5 @@ Separate the namespace with either a semicolon (`:`) or period (`.`)
 - fw -> Frieren_Wiki
 
 ## Example
-<img width="409" height="82" alt="image" src="https://github.com/user-attachments/assets/5d5c7a96-9151-4b95-af8b-aa370b821a4b" />
-<img width="647.25" height="228.75" alt="image" src="https://github.com/user-attachments/assets/3da89fdb-0396-4319-a126-d059670d8ee2" />
+<img width="409" alt="image" src="https://github.com/user-attachments/assets/5d5c7a96-9151-4b95-af8b-aa370b821a4b" />
+<img width="647.25" alt="image" src="https://github.com/user-attachments/assets/3da89fdb-0396-4319-a126-d059670d8ee2" />
