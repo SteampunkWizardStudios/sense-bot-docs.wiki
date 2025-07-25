@@ -1,6 +1,6 @@
 ## [`/role`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role)
-- Claiming
-- Editing
+- [Claiming](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role#claiming)
+- [Editing](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role#editting)
 - Edit options
 - Deleting
 - [Config](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Booster-Role-Config)
