@@ -4,3 +4,7 @@
 
 2. Run `/role claim` to claim the role
 <img width="949" height="138" alt="image" src="https://github.com/user-attachments/assets/6322e8a2-9c8a-4859-a04a-db48e4ad3c89" />
+
+# Editing
+1. Run `/role edit` to bring up your role edit menu if you do not have it up already.
+<img width="888" height="654" alt="image" src="https://github.com/user-attachments/assets/d7d57f9c-92ed-428f-9508-5779f3eb4025" />
