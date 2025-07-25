@@ -16,4 +16,5 @@ After requesting the icon "steampunkSenseCropped.jpg" during review
 Press "Approve" or "Deny", either option will send a DM to the user if their DMs are open, notifying them of the change.
 
 "Approve" will attempt to apply the draft changes and clear them if successful.
+
 "Deny" will cancel the pending edit request and keep draft changes.
