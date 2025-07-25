@@ -1,0 +1,1 @@
+Add the bot [here](https://discord.com/oauth2/authorize?client_id=1263256360825524315)
