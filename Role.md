@@ -1,10 +1,10 @@
 # Claiming
 1. Ensure you are boosting one of the [configured servers](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Booster-Role-Config).
 2. Run `/role edit` to create a role edit menu
-<img width="463.5" height="223.5" alt="image" src="https://github.com/user-attachments/assets/368ec0c9-7919-4c87-9415-49a29055d07e" />
+<img width="463.5" alt="image" src="https://github.com/user-attachments/assets/368ec0c9-7919-4c87-9415-49a29055d07e" />
 
 3. Run `/role claim` to claim the role
-<img width="711.75" height="103.5" alt="image" src="https://github.com/user-attachments/assets/6322e8a2-9c8a-4859-a04a-db48e4ad3c89" />
+<img width="711.75" alt="image" src="https://github.com/user-attachments/assets/6322e8a2-9c8a-4859-a04a-db48e4ad3c89" />
 
 
 # Editing
