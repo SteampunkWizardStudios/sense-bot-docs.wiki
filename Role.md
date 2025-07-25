@@ -1,5 +1,5 @@
 # Claiming
-1. Ensure you are boosting one of the configured servers.
+1. Ensure you are boosting one of the [configured servers](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Booster-Role-Config).
 2. Run `/role edit` to create a role edit menu
 <img width="618" height="298" alt="image" src="https://github.com/user-attachments/assets/368ec0c9-7919-4c87-9415-49a29055d07e" />
 
