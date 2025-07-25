@@ -5,6 +5,6 @@
 - [Deleting](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role#deleting)
 - [Config](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Booster-Role-Config)
 - [Approval Process](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Edit-Approval-Process)
+- [Role Cleanup](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Cleanup)
 ## [`/assign`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Assign)
 ## [`/wiki`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Wiki)
-- Role Cleanup
