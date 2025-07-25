@@ -1,1 +1,5 @@
-# Test
+# Commands
+- `/role`
+- `/wiki`
+- `/role`
+- `/tsar`
