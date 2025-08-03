@@ -8,3 +8,4 @@
 - [Role Cleanup](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Role-Cleanup)
 ## [`/assign`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Assign)
 ## [`/wiki`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Wiki)
+## [`/frieren-nick`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Frieren-Nick)
