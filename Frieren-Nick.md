@@ -1,4 +1,4 @@
-`/frieren-nick` sets your server nickname to a randomized, Friend-themed name made of one of the following adjectives followed by one of the following nouns.
+`/frieren-nick` sets your server nickname to a randomized, Frieren-themed name made of one of the following adjectives followed by one of the following nouns.
 
 <details>
 <summary>Adjective List</summary>
