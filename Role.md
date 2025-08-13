@@ -32,6 +32,8 @@
 The name of the role, when created uses the name "(displayName)'s role"
 
 ## Color
+Does not require approval.
+
 > [!IMPORTANT]
 > You must be boosting a server that grants access to enhanced role styles to use the gradient or holographic options.
 
@@ -117,6 +119,15 @@ The color inputs (`color`, `start` or `end`) accept multiple formats:
 Can be uploaded or set to a previously uploaded icon.
 
 Uploaded icons are stored in the `/uploads/icons` directory with a subdirectory for each user id. Inside the user directories are the uploaded icons, whose names populate the autocomplete for `/role icon-previous`. Icons are never deleted automatically.
+
+Remove your role's icon (not the draft icon), with `/role icon-remove`.
+
+## Edit Menu Buttons
+"Submit" sends a request to make the drafted changes.
+
+"Clear Changes" clears your drafted changes.
+
+"Feedback" links to the feedback/support thread.
 
 # Deleting
 `/role delete`
