@@ -123,6 +123,9 @@ Uploaded icons are stored in the `/uploads/icons` directory with a subdirectory 
 Use `/role icon-remove` to remove your role's icon.
 
 ## Edit Menu Buttons
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/469333be-7f55-4a53-ae9f-c730bfa472de" />
+
+
 "Submit" sends a request to make the drafted changes.
 
 "Clear Changes" clears your drafted changes.
