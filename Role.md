@@ -120,7 +120,7 @@ Can be uploaded or set to a previously uploaded icon.
 
 Uploaded icons are stored in the `/uploads/icons` directory with a subdirectory for each user id. Inside the user directories are the uploaded icons, whose names populate the autocomplete for `/role icon-previous`. Icons are never deleted automatically.
 
-Remove your role's icon (not the draft icon), with `/role icon-remove`.
+Use `/role icon-remove` to remove your role's icon.
 
 ## Edit Menu Buttons
 "Submit" sends a request to make the drafted changes.
