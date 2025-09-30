@@ -70,6 +70,11 @@
 - Jumbo
 
 - Mature
+
+- The Last Great
+
+- Pacifist
+
 </details>
 
 <details>
