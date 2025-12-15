@@ -9,5 +9,6 @@
 ## [`/assign`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Assign)
 ## [`/wiki`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Wiki)
 ## [`/frieren-nick`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Frieren-Nick)
+## [`/self-timeout`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Self-Timeout)
 ## [`/art-perms`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Art-Perms)
 ## [`/remindme`](https://github.com/SteampunkWizardStudios/sense-bot-docs/wiki/Remindme)
