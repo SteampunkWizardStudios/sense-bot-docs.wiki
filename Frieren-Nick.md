@@ -169,4 +169,4 @@
 - Store Owner
 
 - Monk
-<details>
+</details>
